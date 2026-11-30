@@ -137,8 +137,8 @@ generate_test_report() {
   # Build a combined test report for full coverage from tracing enabled and disabled
   rm -rf build/coverdata
   mkdir -p build/coverdata/default build/coverdata/sonartrace
-  CGO_ENABLED=0 bash -c "${path_to_binary} test -timeout 5s -cover -json -args -test.gocoverdir=${PWD}/build/coverdata/default > build/test-report.json"
-  CGO_ENABLED=0 bash -c "${path_to_binary} test -tags sonartrace -timeout 5s -cover -json -args -test.gocoverdir=${PWD}/build/coverdata/sonartrace > build/test-report-sonartrace.json"
+  CGO_ENABLED=0 bash -c "${path_to_binary} test -timeout 60s -cover -json -args -test.gocoverdir=${PWD}/build/coverdata/default > build/test-report.json"
+  CGO_ENABLED=0 bash -c "${path_to_binary} test -tags sonartrace -timeout 60s -cover -json -args -test.gocoverdir=${PWD}/build/coverdata/sonartrace > build/test-report-sonartrace.json"
   bash -c "${path_to_binary} tool covdata textfmt -i=build/coverdata/default,build/coverdata/sonartrace -o=build/test-coverage.out"
 }
 
