@@ -27,7 +27,6 @@ import java.io.PipedInputStream;
 import java.io.PipedOutputStream;
 import java.nio.ByteBuffer;
 import java.nio.ByteOrder;
-import java.nio.file.Files;
 import java.nio.file.Path;
 import java.time.Duration;
 import java.util.ArrayList;
@@ -78,23 +77,7 @@ class GoServerProcessTest {
    */
   @AfterEach
   void deleteTheExtractedExecutables() {
-    extractedExecutables.forEach(GoServerProcessTest::deleteWhenUnlocked);
-  }
-
-  /**
-   * On Windows the image of a process stays locked for a moment after it exits, and {@link TempDir} deletes
-   * once: without this retry a test that stopped its process exactly as it should still fails, on cleanup.
-   */
-  private static void deleteWhenUnlocked(Path path) {
-    Awaitility.await("the Go executable to be unlocked")
-      .atMost(Duration.ofSeconds(10))
-      .pollDelay(Duration.ZERO)
-      .pollInterval(Duration.ofMillis(50))
-      .ignoreExceptionsInstanceOf(IOException.class)
-      .until(() -> {
-        Files.deleteIfExists(path);
-        return true;
-      });
+    extractedExecutables.forEach(GoExecutableFiles::deleteWhenUnlocked);
   }
 
   private static GoServerProcess started(GoServerProcess server) {

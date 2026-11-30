@@ -42,6 +42,7 @@ dependencies {
 
     testFixturesImplementation(project(":sonar-go-frontend"))
     testFixturesImplementation(libs.assertj.core)
+    testFixturesImplementation(libs.awaitility)
     testFixturesImplementation(libs.mockito.core)
     testFixturesImplementation(libs.sonar.analyzer.test.commons)
     testFixturesImplementation(libs.classgraph)
