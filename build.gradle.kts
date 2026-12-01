@@ -58,7 +58,7 @@ sonar {
         property("sonar.projectName", "SonarGo Enterprise")
         property("sonar.links.ci", "https://github.com/SonarSource/sonar-go-enterprise/actions")
         property("sonar.links.scm", "https://github.com/SonarSource/sonar-go-enterprise")
-        property("sonar.links.issue", "https://jira.sonarsource.com/browse/SONARGO")
+        property("sonar.links.issue", "https://sonarsource.atlassian.net/browse/GO")
         property("sonar.exclusions", "**/build/**/*")
         property(
             "sonar.sca.exclusions",

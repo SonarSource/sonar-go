@@ -87,7 +87,7 @@ tasks.jar {
                 "Plugin-Developers" to "SonarSource Team",
                 "Plugin-Display-Version" to displayVersion,
                 "Plugin-Homepage" to "http://redirect.sonarsource.com/plugins/go.html",
-                "Plugin-IssueTrackerUrl" to "https://jira.sonarsource.com/browse/SONARGO",
+                "Plugin-IssueTrackerUrl" to "https://sonarsource.atlassian.net/browse/GO",
                 "Plugin-Key" to "go",
                 "Plugin-License" to "GNU LGPL 3",
                 "Plugin-Name" to "Go Code Quality and Security",
