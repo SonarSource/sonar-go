@@ -28,6 +28,7 @@ kotlin-serialization-plugin = "2.4.10"
 archunit = "1.5.0"
 sonar-scanner-gradle = "7.5.0.8588"
 sonar-scanner-integration-tester = "1.5.0.1412"
+lits-plugin = "0.13.0.16223"
 wiremock = "3.13.2"
 jackson = "2.22.2"
 commons-io = "2.22.0"
@@ -74,6 +75,8 @@ download = { module = "de.undercouch.download:de.undercouch.download.gradle.plug
 kotlinx-serialization-json = { module = "org.jetbrains.kotlinx:kotlinx-serialization-json", version.ref = "kotlinx-serialization-json" }
 archunit = { module = "com.tngtech.archunit:archunit-junit5", version.ref = "archunit" }
 sonar-scanner-integration-tester = { group = "com.sonarsource.scanner.integrationtester", name = "sonar-scanner-integration-tester", version.ref = "sonar-scanner-integration-tester" }
+# Resolved by the scanner integration tester at runtime; declared here so dependency updates and scans see it.
+sonar-lits-plugin = { group = "org.sonarsource.sonar-lits-plugin", name = "sonar-lits-plugin", version.ref = "lits-plugin" }
 wiremock = { group = "org.wiremock", name = "wiremock", version.ref = "wiremock" }
 jackson-bom = { module = "com.fasterxml.jackson:jackson-bom", version.ref = "jackson" }
 jmh-core = { module = "org.openjdk.jmh:jmh-core", version.ref = "jmh" }
