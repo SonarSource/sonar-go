@@ -18,6 +18,7 @@ package main
 import (
 	"context"
 	"fmt"
+	"go/token"
 	"go/types"
 	"io/fs"
 	"os"
@@ -159,7 +160,7 @@ func (gc *GcExporter) getPackageFromFile(file fs.File, path string, imports map[
 	if imports == nil {
 		imports = make(map[string]*types.Package)
 	}
-	pkg, err := gcexportdata.Read(file, nil, imports, path)
+	pkg, err := gcexportdata.Read(file, token.NewFileSet(), imports, path)
 	if err != nil {
 		msg := err.Error()
 		if strings.HasPrefix(msg, "internal error while importing") && strings.HasSuffix(msg, "(runtime error: invalid memory address or nil pointer dereference); please report an issue") {
