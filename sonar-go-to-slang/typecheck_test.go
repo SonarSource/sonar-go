@@ -424,7 +424,7 @@ func TestImport_sharedCacheDeduplicatesTransitiveDeps(t *testing.T) {
 	inFile, err := os.Open(filepath.Join(tmpDir, "net_http.o"))
 	assert.NoError(t, err)
 	defer inFile.Close()
-	roundTrippedPkg, err := gcexportdata.Read(inFile, nil, make(map[string]*types.Package), "net/http")
+	roundTrippedPkg, err := gcexportdata.Read(inFile, token.NewFileSet(), make(map[string]*types.Package), "net/http")
 	assert.NoError(t, err, "round-trip read must succeed")
 	assert.Equal(t, "net/http", roundTrippedPkg.Path())
 }

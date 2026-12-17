@@ -4,7 +4,7 @@ go 1.27.3
 
 require (
 	github.com/stretchr/testify v1.12.1
-	golang.org/x/tools v0.49.0
+	golang.org/x/tools v0.54.0
 	google.golang.org/protobuf v1.36.12
 )
 
@@ -16,4 +16,4 @@ require go.yaml.in/yaml/v3 v3.0.5 // indirect
 // "exclude" matches one exact version: after updating golang.org/x/crypto, put here the golang.org/x/net version
 // that "go mod graph" reports, then run "go mod tidy".
 // Test_go_mod_graph_does_not_list_golang_org_x_net in dependencies_test.go fails until this is done.
-exclude golang.org/x/net v0.58.0
+exclude golang.org/x/net v0.65.0
