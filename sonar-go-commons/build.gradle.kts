@@ -45,7 +45,6 @@ dependencies {
     testFixturesImplementation(libs.awaitility)
     testFixturesImplementation(libs.mockito.core)
     testFixturesImplementation(libs.sonar.analyzer.test.commons)
-    testFixturesImplementation(libs.classgraph)
     testFixturesImplementation(libs.junit.jupiter.api)
     testFixturesImplementation(libs.sonar.plugin.api.scanner.impl)
     testFixturesImplementation(libs.sonar.sensor.test.fixtures)
