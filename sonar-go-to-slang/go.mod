@@ -8,7 +8,7 @@ require (
 	google.golang.org/protobuf v1.36.12
 )
 
-require go.yaml.in/yaml/v3 v3.0.5 // indirect
+require go.yaml.in/yaml/v3 v3.0.6 // indirect
 
 // golang.org/x/net appears in the module graph only because golang.org/x/crypto requires it in its own go.mod.
 // No package of it is compiled into the binary ("go mod why -m golang.org/x/net" reports that it is not needed),
