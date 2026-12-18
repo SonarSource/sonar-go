@@ -43,7 +43,6 @@ dependencies {
     testImplementation(libs.assertj.core)
     testImplementation(libs.mockito.core)
     testImplementation(libs.sonar.analyzer.test.commons)
-    testImplementation(libs.classgraph)
     testImplementation(libs.junit.jupiter.api)
     testImplementation(libs.junit.jupiter.params)
     testImplementation(libs.sonar.plugin.api.scanner.impl)
